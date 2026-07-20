@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#/">ShopEase</a>
+    <nav class="nav">
+      <a href="#/">Products</a>
+      <a href="#/orders">Orders</a>
+      <button id="cartButton" class="icon-button" type="button" aria-label="Open cart">
+        Cart <span id="cartCount">0</span>
+      </button>
+      <button id="authButton" class="secondary-button" type="button">Login</button>
+    </nav>
+  </header>
+
+  <main id="app" class="app-shell"></main>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Your cart</h2>
+      <button id="closeCart" class="icon-only" type="button" aria-label="Close cart">x</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <a class="primary-button full" href="#/checkout">Checkout</a>
+    </div>
+  </aside>
+  <div id="overlay" class="overlay"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

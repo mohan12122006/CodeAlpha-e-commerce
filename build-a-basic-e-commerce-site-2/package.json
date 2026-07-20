@@ -1,0 +1,13 @@
+{
+  "name": "basic-ecommerce-site",
+  "version": "1.0.0",
+  "description": "Basic e-commerce site with Express, HTML, CSS, and JavaScript.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

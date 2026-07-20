@@ -1,0 +1,62 @@
+[
+  {
+    "id": "desk-lamp",
+    "name": "Aurora Desk Lamp",
+    "category": "Home Office",
+    "price": 42.99,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "A warm, dimmable lamp for focused evening work.",
+    "description": "The Aurora Desk Lamp combines soft-touch controls, three brightness levels, and a compact weighted base for study spaces, bedside tables, and small desks.",
+    "stock": 18
+  },
+  {
+    "id": "canvas-tote",
+    "name": "Everyday Canvas Tote",
+    "category": "Accessories",
+    "price": 28,
+    "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Durable cotton canvas with roomy interior pockets.",
+    "description": "Built for errands, books, and daily carry, this structured tote has reinforced handles, an inner zip pocket, and a water-resistant lining.",
+    "stock": 35
+  },
+  {
+    "id": "ceramic-mug",
+    "name": "Handmade Ceramic Mug",
+    "category": "Kitchen",
+    "price": 18.5,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "A 12 oz mug with a satin glaze finish.",
+    "description": "Each mug is kiln-fired with a subtle speckled glaze, comfortable handle, and dishwasher-safe finish for everyday coffee and tea.",
+    "stock": 44
+  },
+  {
+    "id": "wireless-speaker",
+    "name": "Pocket Wireless Speaker",
+    "category": "Electronics",
+    "price": 64.95,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Compact Bluetooth speaker with crisp room-filling sound.",
+    "description": "A splash-resistant speaker with 14 hours of battery life, USB-C charging, and a textured grip for travel, kitchens, and patios.",
+    "stock": 21
+  },
+  {
+    "id": "notebook-set",
+    "name": "Linen Notebook Set",
+    "category": "Stationery",
+    "price": 22.75,
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Three lay-flat notebooks with dot-grid pages.",
+    "description": "This set includes three linen-bound notebooks with numbered pages, dot-grid interiors, and sturdy stitched binding for planning or sketching.",
+    "stock": 52
+  },
+  {
+    "id": "plant-stand",
+    "name": "Walnut Plant Stand",
+    "category": "Decor",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Minimal raised stand for medium indoor planters.",
+    "description": "Made from finished walnut with a reversible height design, this plant stand adds warmth and lift to living rooms and balconies.",
+    "stock": 16
+  }
+]

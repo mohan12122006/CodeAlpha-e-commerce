@@ -1,0 +1,24 @@
+[
+  {
+    "id": "962e679c-032d-4116-b339-55e0cef80ebc",
+    "userId": "90996089-a83e-43ba-9410-e92ffba85944",
+    "items": [
+      {
+        "productId": "canvas-tote",
+        "name": "Everyday Canvas Tote",
+        "price": 28,
+        "quantity": 1,
+        "subtotal": 28
+      }
+    ],
+    "total": 28,
+    "shipping": {
+      "name": "m mgmerkmtg",
+      "address": "dawefearf",
+      "city": "sferf",
+      "zip": "631206"
+    },
+    "status": "Processing",
+    "createdAt": "2026-07-16T16:20:34.666Z"
+  }
+]
